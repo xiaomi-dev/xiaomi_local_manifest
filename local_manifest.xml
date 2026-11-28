@@ -14,6 +14,7 @@
     <project name="xiaomi-dev/android_kernel_xiaomi_sdm660" path="kernel/xiaomi/sdm660" remote="private" />
     <project name="xiaomi-dev/android_vendor_xiaomi_clover" path="vendor/xiaomi/clover" remote="private" />
     <project name="xiaomi-dev/android_vendor_xiaomi_sdm660-common" path="vendor/xiaomi/sdm660-common" remote="private" />
+    <project name="LineageOS/android_kernel_xiaomi_sdm660" path="kernel/xiaomi/sdm660-4.19" remote="git" />"
 
     <!-- cepheus -->
     <project name="xiaomi-dev/android_kernel_xiaomi_sm8150" path="kernel/xiaomi/sm8150" remote="private" />"
